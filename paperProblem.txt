@@ -1,0 +1,23 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+/* run this program using the console pauser or add your own getch, system("pause") or input loop */
+ /*Paper folding Problem - Yaswant kanetkar 16th edition let US C Chapter-1 Date : 19 July2005
+ Author Pradeep Bhardwaj
+ Centre for Electronics & Computing Research,Delhi,India.
+ */
+int main(int argc, char *argv[]) {
+	int A0_L=1189, A0_B=841;
+	int An_L=0,An_B=0,i=0;
+	for( i=0;i<8;i++){
+	
+		printf("%d --%d\n",A0_L,A0_B);
+		An_B=A0_L/2;
+		A0_L=A0_B;
+		A0_B=An_B;
+	
+	}
+	
+	
+	return 0;
+}
